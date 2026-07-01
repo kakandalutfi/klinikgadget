@@ -1216,6 +1216,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (max-width: 768px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+
     .navbar {
         position: fixed;
         top: 0;
@@ -1240,16 +1244,73 @@ h1, h2, h3, h4, h5, h6 {
     }
     .hero-container { grid-template-columns: 1fr; text-align: center; }
     .hero-desc { margin: 0 auto 30px; }
-    .hero-buttons { justify-content: center; }
     .hero-trust { justify-content: center; }
-    .hero-title { font-size: 2.5rem; }
+    .hero-title { font-size: 2.25rem; }
     .hero-subtitle { font-size: 1.5rem; }
     
+    .badge-hero {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+        white-space: normal;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        max-width: 320px;
+        margin: 0 auto 30px;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        padding: 14px 28px;
+        font-size: 1rem;
+    }
+
+    .image-wrapper {
+        max-width: 100%;
+    }
+
+    .floating-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 1.5rem;
+    }
+    
     .badge-grid { grid-template-columns: 1fr; }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
     .why-grid { grid-template-columns: 1fr; }
+    .why-us-image img {
+        height: 300px;
+    }
+
+    .service-call {
+        margin: 40px 0;
+        border-radius: 0;
+    }
+    .service-call .title {
+        font-size: 1.85rem;
+        margin-bottom: 12px;
+    }
     .call-content { grid-template-columns: 1fr; text-align: center; }
     .call-text { padding-left: 0; }
-    .scooter-img { margin-bottom: 0; }
+    .call-image {
+        justify-content: center;
+        margin-top: 20px;
+    }
+    .scooter-img {
+        max-width: 100%;
+        width: 280px;
+        margin: 0 auto;
+    }
     
     .team-grid { grid-template-columns: 1fr; }
     .timeline { grid-template-columns: 1fr; }
@@ -1258,6 +1319,5 @@ h1, h2, h3, h4, h5, h6 {
     .footer-grid { grid-template-columns: 1fr; gap: 30px; }
     .footer-bottom { flex-direction: column; text-align: center; gap: 10px; }
     
-    .service-call { margin: 50px 0; border-radius: 0; }
     .overlay-card { position: static; margin-top: -30px; margin-inline: 20px; }
 }
